@@ -1,29 +1,36 @@
-# VOLT STUNT – 3D Tesla Night Stunt Game
+# VOLT STUNT — 3D Browser Stunt Game
 
-[**Play the live game**](https://apex-black-alpha.vercel.app)
+[Play the live game](https://apex-black-alpha.vercel.app) · [Visit my portfolio](https://akshith-portfolio-tau.vercel.app) · [Source code](https://github.com/akhiakshith/Apex)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-111111?style=for-the-badge&logo=google-chrome&logoColor=white)](https://akshith-portfolio-tau.vercel.app)
+A browser-based 3D stunt-driving game built with HTML, CSS, JavaScript and Three.js. Drive across a night-time stunt course, use ramps to perform flips and rolls, manage nitro, and build a score through clean landings.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-111111?style=for-the-badge&logo=google-chrome&logoColor=white)](https://akshith-portfolio-tau.vercel.app)
-Pure HTML/CSS/JS + Three.js (loaded from jsDelivr CDN). No build step.
-
-## Files
-`index.html` · `style.css` · `game.js` · `vercel.json`
+## Features
+- 3D driving scene rendered with Three.js.
+- Ramps and stunt mechanics, including flips and barrel rolls.
+- Nitro boost and score tracking.
+- Keyboard and on-screen touch controls.
+- Static front end with no application build step.
 
 ## Controls
-| Action | Keyboard | Mobile |
+| Action | Keyboard | Touch |
 |---|---|---|
-| Gas / front flip (air) | W / ↑ | ▲ |
-| Brake / back flip (air) | S / ↓ | ▼ |
-| Steer / barrel roll (air) | A D / ← → | ◀ ▶ |
+| Accelerate / front flip in air | W / ↑ | ▲ |
+| Brake / back flip in air | S / ↓ | ▼ |
+| Steer / barrel roll in air | A / D / ← / → | ◀ ▶ |
 | Nitro | Shift / Space | NITRO |
 
-Land wheels-down to score. Flips, rolls and airtime build bonus points; perfect landings refill nitro.
-
 ## Run locally
-`npx serve .`  or  `python3 -m http.server 8000` → open http://localhost:8000
+    git clone https://github.com/akhiakshith/Apex.git
+    cd Apex
+    python3 -m http.server 8000
 
-## Deploy on Vercel
-**CLI:** `npm i -g vercel` → inside this folder run `vercel` (answer defaults) → `vercel --prod`.
-**GitHub:** push this folder to a repo → vercel.com/new → import → Framework Preset **Other**, leave Build Command and Output Directory empty → Deploy.
-**Drag & drop:** `vercel deploy` from the folder, or import the folder as a project in the dashboard.
+Open http://localhost:8000.
+
+## Deployment
+The game is deployed at https://apex-black-alpha.vercel.app. The project is a static HTML/CSS/JavaScript site; Three.js is loaded from a CDN.
+
+## Project files
+- index.html — page structure and Three.js setup.
+- style.css — layout and visual styling.
+- game.js — driving, controls and stunt gameplay.
+- vercel.json — Vercel static-site routing configuration.
