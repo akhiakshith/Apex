@@ -1,5 +1,9 @@
 # VOLT STUNT – 3D Tesla Night Stunt Game
 
+[**Play the live game**](https://apex-black-alpha.vercel.app)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-111111?style=for-the-badge&logo=google-chrome&logoColor=white)](https://akshith-portfolio-tau.vercel.app)
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-111111?style=for-the-badge&logo=google-chrome&logoColor=white)](https://akshith-portfolio-tau.vercel.app)
 Pure HTML/CSS/JS + Three.js (loaded from jsDelivr CDN). No build step.
 
